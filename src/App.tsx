@@ -62,7 +62,7 @@ export default function App() {
       setContas(data);
     } catch (err: any) {
       console.error(err);
-      setInitError('Houve um erro conectando ao backend. Verifique se o servidor está rodando.');
+      setInitError(`Houve um erro conectando ao backend: ${err.message}`);
     } finally {
       setLoading(false);
     }
