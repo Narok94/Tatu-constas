@@ -1,0 +1,6 @@
+{
+  "name": "Contas a Pagar",
+  "description": "Sistema moderno para gestão de contas a pagar, com painel de despesas, categorização, status de pagamento, recorrência e parcelamento.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
